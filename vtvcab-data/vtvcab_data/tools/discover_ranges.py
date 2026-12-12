@@ -5,7 +5,6 @@ import typer
 from niquests import HTTPError
 from structlog import get_logger
 from structlog.stdlib import BoundLogger
-
 from vtvcab_data.lib import pull_listing
 
 log: BoundLogger = get_logger(name="vtvcab_data/tools/discover_ranges")
@@ -23,11 +22,18 @@ async def find_max_date(start=date(2022, 12, 31)):
             if e.response.status_code == 429:
                 raise RuntimeError("Rate limited")
 
-            if e.response.status_code == 500:
-                await llog.adebug("Out of range", candidate=day.isoformat())
-                return False  # Assumption: outside supported range
+            # if e.response.status_code == 500:
+            #     await llog.adebug("Out of range", candidate=day.isoformat())
+            #     return False  # Assumption: outside supported range
             raise
         else:
+            d = response.data
+            if len(d["data"]) == 0:
+                await llog.adebug(
+                    "No data return, potentially out of range",
+                    candidate=day.isoformat(),
+                )
+                return False  # Assumption: outside supported range
             await llog.adebug("Found accepted date", candidate=day.isoformat())
             return True
 
