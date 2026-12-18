@@ -2,7 +2,6 @@ from pathlib import Path
 
 import anyio
 import typer
-
 from vtvcab_data.manifest import ManifestBuilder
 
 

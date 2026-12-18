@@ -15,6 +15,7 @@ dependencies = [
     "dulwich>=1.1.0",
     "faker>=40.5.1",
     "fastapi[standard]>=0.135.2",
+    "frozendict>=2.4.7",
     "fsspec[http]>=2026.4.0",
     "ftputil>=5.2.0",
     "htmllistparse>=0.6.1",
@@ -32,6 +33,7 @@ dependencies = [
     "markdown-it-py[linkify,plugins]>=4.0.0",
     "markdownmaker>=0.4.0",
     "more-itertools>=10.8.0",
+    "mwsql>=1.0.4",
     "mwxml>=0.3.8",
     "nh3>=0.3.4",
     "openapi-pydantic>=0.5.1",
@@ -42,6 +44,7 @@ dependencies = [
     "polyfactory>=3.3.0",
     "prompt-toolkit>=3.0.52",
     "psutil>=7.2.2",
+    "pybgpkit-parser>=0.25.0",
     "pydantic[email]>=2.12.5",
     "pygit2>=1.19.2",
     "pyinterpeter",
@@ -97,6 +100,12 @@ members = [
     "vtvgo-data",
     "sg-mewatch-lolololololol",
     "jio",
+    "crawlers",
+    "abcnetiview",
+    "ruffdata",
+    "dhpurl",
+    "dhoa",
+    "abcnetiview2",
 ]
 
 [tool.uv.sources]

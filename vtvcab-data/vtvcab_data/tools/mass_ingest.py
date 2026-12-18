@@ -3,7 +3,6 @@ from pathlib import Path
 
 import anyio
 import typer
-
 from vtvcab_data.crawler import Crawler
 
 

@@ -1,0 +1,148 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+        "region": {
+            "type": "string"
+        },
+        "date": {
+            "type": "string"
+        },
+        "schedule": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "channel": {
+                        "type": "string"
+                    },
+                    "listing": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "start_time": {
+                                    "type": "string"
+                                },
+                                "end_time": {
+                                    "type": "string"
+                                },
+                                "show_id": {
+                                    "type": "integer"
+                                },
+                                "show_type": {
+                                    "type": "string"
+                                },
+                                "title": {
+                                    "type": "string"
+                                },
+                                "episode_title": {
+                                    "type": "string"
+                                },
+                                "episode_num": {
+                                    "type": "integer"
+                                },
+                                "series_num": {
+                                    "type": "integer"
+                                },
+                                "description": {
+                                    "type": "string"
+                                },
+                                "length": {
+                                    "type": "number"
+                                },
+                                "rating": {
+                                    "type": "string"
+                                },
+                                "consumer_advice": {
+                                    "type": "string"
+                                },
+                                "repeat": {
+                                    "type": "boolean"
+                                },
+                                "captioning": {
+                                    "type": "boolean"
+                                },
+                                "live": {
+                                    "type": "boolean"
+                                },
+                                "genres": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "string"
+                                    }
+                                },
+                                "crid": {
+                                    "type": "string"
+                                },
+                                "series-crid": {
+                                    "type": "string"
+                                },
+                                "image_file": {
+                                    "type": "string"
+                                },
+                                "access_service": {
+                                    "type": "object",
+                                    "properties": {
+                                        "access_service_ref": {
+                                            "type": "string"
+                                        },
+                                        "access_service_language": {
+                                            "type": "string"
+                                        }
+                                    },
+                                    "required": [
+                                        "access_service_language",
+                                        "access_service_ref"
+                                    ]
+                                },
+                                "repeat_events": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "object",
+                                        "properties": {
+                                            "ch": {
+                                                "type": "string"
+                                            },
+                                            "dt": {
+                                                "type": "string"
+                                            }
+                                        },
+                                        "required": [
+                                            "ch",
+                                            "dt"
+                                        ]
+                                    }
+                                },
+                                "prog_slug": {
+                                    "type": "string"
+                                },
+                                "onair_title": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "description",
+                                "end_time",
+                                "length",
+                                "rating",
+                                "show_type",
+                                "start_time",
+                                "title"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "channel",
+                    "listing"
+                ]
+            }
+        }
+    },
+    "required": [
+        "date",
+        "region",
+        "schedule"
+    ]
+}

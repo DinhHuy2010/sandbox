@@ -1,0 +1,32 @@
+StartDefinitionOf "main"
+    DefineAboutObject
+        ObjectName "main"
+        ObjectType Function
+        ObjectDescription "The main function of the lol.api module."
+    EndAboutObject
+    DefineFunctionParameters
+        <empty>
+    EndFunctionParameters
+    DefineBody
+        StartAction
+            RequireExternalAction "builtins@localhost:/Print" as "Print"
+            Execute Print with "Hello, World!"
+        EndAction
+    EndBody
+EndDefinitionOf "main"
+
+StartDefinitionOf "archive"
+    DefineAboutObject
+        ObjectName "archive"
+        ObjectType Archive
+    EndAboutObject
+    DefineAboutArchive
+        CompressionType "archive@localhost:/zstd;level=9"
+        ArchiveFormat "archive@localhost:/tar"
+    En
+    ArchiveMembers
+        AddArchiveMember "local@localhost:/system/hello/world.txt" # /system means PWD
+        AddArchiveMember "local@localhost:/system/hello/world2.txt" # /system means PWD
+        AddArchiveMemberRecursive "local@localhost:/system/code/*" # /system means PWD
+    EndArchiveMembers
+EndDefinitionOf "archive"

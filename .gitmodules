@@ -4,3 +4,6 @@
 [submodule "json-schema-project/jsonschema-official-testsuite"]
 	path = json-schema-project/jsonschema-official-testsuite
 	url = https://github.com/json-schema-org/JSON-Schema-Test-Suite.git
+[submodule "dhoa/_oadocs"]
+	path = dhoa/_oadocs
+	url = https://github.com/ourresearch/openalex-help.git

@@ -5,7 +5,6 @@ from sys import stderr, stdout
 import anyio
 import msgspec
 import typer
-
 from vtvcab_data.lib import pull_listing
 
 

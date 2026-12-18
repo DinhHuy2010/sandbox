@@ -1,0 +1,8 @@
+[project]
+name = "dhpurl"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.143.3",
+    "packageurl-python>=0.17.6",
+]

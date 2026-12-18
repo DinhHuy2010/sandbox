@@ -1,5 +1,4 @@
 import argparse
-import json
 from pathlib import Path
 from secrets import token_hex
 

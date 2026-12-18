@@ -1,0 +1,10 @@
+[project]
+name = "abcnetiview2"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "anyio>=4.15.1",
+    "httpx2[http2]>=2.13.1",
+    "msgspec>=0.22.0",
+    "uvloop>=0.23.0",
+]
